@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+presidio-analyzer
+presidio-anonymizer
+python-dotenv
+spacy

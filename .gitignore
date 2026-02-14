@@ -1,0 +1,16 @@
+# Ambiente Virtual
+venv/
+.venv/
+env/
+
+# Configurações de Senhas e Chaves
+.env
+
+# Temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporários do Windows
+Thumbs.db
+Desktop.ini
